@@ -12,7 +12,7 @@ Welcome to the home-assistant wiki!
 
 `sudo usermod -aG docker pi`
 
-create container for Home assistant:
+Create a container for Home assistant:
 
 `sudo docker run --init -d --name="home-assistant" -e TZ=Europe/Amsterdam -v /home/pi/ha:/config --net=host homeassistant/raspberrypi4-homeassistant:stable`
 
